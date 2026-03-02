@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The KernelGarden</title>
+
+  <!-- Fuentes: Press Start 2P (pixel/retro) + Share Tech Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Share+Tech+Mono&family=Special+Elite&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css">
+  <!-- Preload de imágenes  -->
+  <link rel="preload" as="image" href="img/logo.png">
+  <link rel="icon" type="image/png" href="img/logo.jpg">
+</head>
+
+<body>
+
+  <!-- ==========================================
+       BARRA DE NAVEGACIÓN
+  ========================================== -->
+  <nav>
+    <a href="#hero" class="logo">[ KernelGarden ]</a>
+
+    <ul>
+      <!-- Links a cada sección de la página -->
+      <li><a href="#sobre">Sobre Nosotros</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#extras">Extras</a></li>
+      <li><a href="#foro">Foro</a></li>
+      <li><a href="mailto: dabarrientos_1333@unihumboldt.edu.co">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- ==========================================
+       SECCIÓN HERO
+  ========================================== -->
+  <section id="hero">
+    <!-- Imagen de fondo tenue (código / programación) -->
+    <div class="hero-img" aria-hidden="true"></div>
+
+    <!-- Título principal -->
+    <h1>THE KERNELGARDEN<span class="cursor"></span></h1>
+
+    <!-- Descripción breve del grupo -->
+    <p class="subtitulo">
+      Seis ingenieros de software. Un jardín donde crecen programas,
+      juegos, exploits y modelos de IA.
+    </p>
+
+    <!-- Botones de acción -->
+    <div class="btn-group">
+      <a href="#proyectos" class="btn">Ver Proyectos</a>
+      <a href="https://github.com/dbarrientos-dev/The-KernelGarden-games" class="btn secundario">Entrar al github</a>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+     SECCIÓN: NOSOTROS
+========================================== -->
+<section id="nosotros">
+
+  <!-- Encabezado -->
+  <p class="seccion-titulo">// NOSOTROS</p>
+  <div class="seccion-linea"></div>
+
+  <!-- Descripción del equipo -->
+  <p class="intro">
+    Somos un grupo de 6 amigos y compañeros de ingeniería de software en la CUE AVH.
+    Nos apasiona construir cosas y aprender lo más de ellas: desde bots simples para telegram hasta sistemas
+    distribuidos, pasando por ciberseguridad, backend de alto rendimiento
+    y videojuegos creativos donde la informática se cruza con el arte.
+    Este es nuestro laboratorio: The KernelGarden.
+  </p>
+
+  <!-- Imagen decorativa -->
+  <img
+    src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=900&q=80&auto=format&fit=crop"
+    alt="Equipo programando en laptops"
+    class="img-decorativa"
+  />
+
+  <!-- Grid de los 6 miembros -->
+  <div class="equipo-grid">
+
+    <!-- 1. Daniel -->
+    <div class="miembro">
+      <img class="avatar" src="./img/1.jpg" alt="Daniel - Backend y liderazgo">
+      <h3>Daniel</h3>
+      <span class="rol">Líder · Backend · Arquitectura en Rust</span>
+    </div>
+
+    <!-- 2. Santiago -->
+    <div class="miembro">
+      <img class="avatar" src="./img/3.jpg" alt="Santiago - Desarrollo visual">
+      <h3>Santiago</h3>
+      <span class="rol">Frontend · Diseño UI/UX · Experiencia del usuario</span>
+    </div>
+
+    <!-- 3. Juan -->
+    <div class="miembro">
+      <img class="avatar" src="./img/2.jpg" alt="Juan - Ciberseguridad y lógica de servidor">
+      <h3>Juan</h3>
+      <span class="rol">Ciberseguridad · Lógica del Servidor · Kali Linux</span>
+    </div>
+
+    <!-- 4. Miguel -->
+    <div class="miembro">
+      <img class="avatar" src="./img/4.jpg" alt="Miguel - Literatura e informática">
+      <h3>Miguel</h3>
+      <span class="rol">Narrativa · Informática · Documentación</span>
+    </div>
+
+    <!-- 5. Steeven -->
+    <div class="miembro">
+      <img class="avatar" src="./img/5.jpg" alt="Steeven - Matemáticas y programación">
+      <h3>Steeven</h3>
+      <span class="rol">Matemáticas Aplicadas · Algoritmos · Programación de muy Bajo Nivel</span>
+    </div>
+
+    <!-- 6. David -->
+    <div class="miembro">
+      <img class="avatar" src="./img/6.jpg" alt="David - Música y programación">
+      <h3>David</h3>
+      <span class="rol">Músico · Programación · Sistemas Interactivos</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- ==========================================
+     SECCIÓN: PROYECTOS
+========================================== -->
+<section id="proyectos">
+  <div class="inner">
+    <p class="seccion-titulo">// PROYECTOS</p>
+    <div class="seccion-linea"></div>
+
+    <div class="proyectos-grid">
+
+      <!-- Proyecto 1 -->
+      <div class="proyecto-card">
+        <img src="./img/pag4.jpeg" alt="CafeBinario Wiki Técnica" class="proyecto-img">
+        <div class="proyecto-contenido">
+          <h3>CafeBinario</h3>
+          <p>
+            Wiki técnica FOSS diseñada para entender el universo digital
+            desde los fundamentos hasta investigación avanzada.
+            Linux, electrónica y ciencias de la computación con rigor real.
+          </p>
+          <div class="tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JS</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Proyecto 2 -->
+      <div class="proyecto-card">
+        <img src="./img/pag3.jpeg" alt="Pangolin The Gamer videojuego" class="proyecto-img">
+        <div class="proyecto-contenido">
+          <h3>Pangolin: The Game</h3>
+          <p>
+            Un videojuego indie nacido en el Quindío.
+            ¿Podrás alcanzar la gorra del pangolín?
+            Precisión, física y reflejos.
+          </p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Blender</span>
+            <span class="tag">Godot</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Proyecto 3 -->
+      <div class="proyecto-card">
+        <img src="./img/pag1.jpg" alt="The SoundGarden música y programación" class="proyecto-img">
+        <div class="proyecto-contenido">
+          <h3>The SoundGarden</h3>
+          <p>
+            Proyecto que une ciencia y arte sonoro.
+            Programación creativa, síntesis digital y sistemas interactivos
+            desde Armenia, Quindío.
+          </p>
+          <div class="tags">
+            <span class="tag">Rust</span>
+            <span class="tag">React</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Proyecto 4 -->
+      <div class="proyecto-card">
+        <img src="./img/pag2.jpeg" alt="Sad Satan FanGame terror" class="proyecto-img">
+        <div class="proyecto-contenido">
+          <h3>Sad Satan: The remake</h3>
+          <p>
+            Remake experimental enfocado en atmósfera,
+            iluminación y tensión psicológica.
+            Sobrevive si puedes.
+          </p>
+          <div class="tags">
+            <span class="tag">Rust</span>
+            <span class="tag">Python</span>
+            <span class="tag">Blender</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Proyecto Futuro -->
+      <div class="proyecto-card proyecto-futuro">
+        <img src="./img/pag5.jpg" alt="PRÓXIMO" class="proyecto-img">
+        <div class="proyecto-contenido">
+          <h3>??? PRÓXIMO</h3>
+          <p> Algo está creciendo en el jardín de metal...
+          </p>
+          <div class="tags">
+            <span class="tag">???</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="kernelgarden-games">
+  <div class="extra-bloque">
+    <h2>// KERNELGARDEN_GAMES</h2>
+    <img src="./img/kernelgarden_games.jpeg" alt="PRÓXIMO" class="proyecto-img">
+    <div class="linea-sub"></div>
+
+    <div class="games-wrapper">
+
+      <div class="game-card">
+        <div class="game-header">
+          <h3>Pangolin: The Games</h3>
+          <span class="estado">EN DESARROLLO</span>
+        </div>
+
+        <p class="game-descripcion">
+          UUn videojuego indie nacido en el Quindío. ¿Podrás alcanzar la gorra del pangolín? Precisión, física y reflejos.
+        </p>
+
+        <div class="game-meta">
+          <span>Motor: Godot</span>
+          <span>Género: Estrategia / Troll</span>
+          <span>Plataforma: Linux/MacOS/Windows</span>
+        </div>
+
+        <div class="game-acciones">
+          <a href="#" class="btn-juego">Ver Proyecto</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- ==========================================
+       SECCIÓN: FILESYSTEM / SOBRE MÍ
+  ========================================== -->
+  <section id="sobre">
+    <!-- Encabezado -->
+    <p class="seccion-titulo">// FILESYSTEM</p>
+    <div class="seccion-linea"></div>
+
+    <!-- Layout de dos columnas -->
+    <div class="sobre-layout">
+
+      <!-- Terminal con estructura de carpetas -->
+      <div class="terminal">
+        <!-- Barra de título estilo macOS/Linux -->
+        <div class="barra-title">
+          <span class="dot rojo"></span>
+          <span class="dot amarillo"></span>
+          <span class="dot verde"></span>
+          <span class="titulo-ventana">~/kernelgarden</span>
+        </div>
+
+        <!-- Árbol de archivos (temático) -->
+        <div class="linea"><span class="prompt">$ </span>tree .</div>
+        <div class="linea">.</div>
+
+        <div class="linea carpeta">├── sobre_mi/</div>
+        <div class="linea archivo">│   ├── bio.md</div>
+        <div class="linea archivo">│   ├── skills.json</div>
+        <div class="linea archivo">│   └── contacto.txt</div>
+        <div class="linea carpeta">├── musica/</div>
+        <div class="linea archivo">│   ├── playlist.m3u</div>
+        <div class="linea archivo">│   └── favoritos.txt</div>
+        <div class="linea carpeta">├── jueguitos/</div>
+        <div class="linea archivo">│   ├── terraria.md/</div>
+        <div class="linea archivo">│   └── indie_favorites.txt</div>
+        <div class="linea carpeta">├── proyectos/</div>
+        <div class="linea archivo">│   ├── The SoundGarden/</div>
+        <div class="linea archivo">│   ├── Pangolin: the game/</div>
+        <div class="linea archivo">│   ├── CafeBinario/</div>
+        <div class="linea archivo">│   ├── Sad satan:remake/</div>
+        <div class="linea carpeta">└── foro/</div>
+        <div class="linea archivo">    ├── ciberseguridad/</div>
+        <div class="linea archivo">    ├── ia_ml/</div>
+        <div class="linea archivo">    └── gamedev/</div>
+
+        <br/>
+        <div class="linea"><span class="prompt">$ </span><span class="cursor"></span></div>
+      </div>
+
+      <!-- Texto descriptivo -->
+      <div class="sobre-texto">
+        <h2>¿Quiénes somos?</h2>
+        <p>
+          Somos un grupo de 6 amigos que se conocieron estudiando
+          ingeniería de software. Compartimos el mismo amor por el código
+          limpio, los retos de seguridad, la IA y los juegos.
+        </p>
+        <p>
+          The KernelGarden es nuestro espacio en la web: un lugar donde
+          publicar proyectos, compartir ideas, y documentar lo que
+          aprendemos en el camino.
+        </p>
+
+        <!-- Lista de áreas de interés -->
+        <ul class="intereses">
+          <li>Ciberseguridad &amp; CTF</li>
+          <li>Inteligencia Artificial &amp; Machine Learning</li>
+          <li>Ciencias de la Computación</li>
+          <li>Desarrollo de videojuegos</li>
+          <li>Sistemas &amp; DevOps</li>
+          <li>Programación de sistemas (Rust, C)</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="extra-bloque">
+  <h2>// SISTEMAS OPERATIVOS DEL EQUIPO</h2>
+  <div class="linea-sub"></div>
+
+  <div class="sistemas-wrapper">
+
+    <!-- Grid de tarjetas -->
+    <div class="sistemas-grid">
+
+      <div class="sistema-card fedora">
+        <h3>Daniel</h3>
+        <p class="sistema-nombre">Fedora KDE</p>
+        <p class="descripcion">
+          Entorno super moderno y altamente personalizable, demasiado.
+          Ideal para backend, control fino del sistema y productividad técnica.
+          consumo moderado, te la pasaras más personalizando que programando.
+        </p>
+        <span class="tag">Plasma · Rendimiento · Customización</span>
+      </div>
+
+      <div class="sistema-card fedora">
+        <h3>Juan</h3>
+        <p class="sistema-nombre">Fedora GNOME</p>
+        <p class="descripcion">
+          Minimalismo enfocado en flujo de trabajo limpio. 
+          Seguridad sólida y lógica estructurada de servidor.
+          demasiado nerfear demasiado cuando tenés una laptop con alta potencia.
+        </p>
+        <span class="tag">GNOME · Enfoque · productividad</span>
+      </div>
+
+      <div class="sistema-card mint">
+        <h3>Miguel</h3>
+        <p class="sistema-nombre">Linux Mint</p>
+        <p class="descripcion">
+          Estabilidad clásica y experiencia cómoda.
+          Ideal para documentación, soporte y tareas técnicas continuas.
+          No te quedas sin PC de la nada.
+        </p>
+        <span class="tag">Cinnamon · Estable · Muy genial</span>
+      </div>
+
+      <div class="sistema-card arch">
+        <h3>David</h3>
+        <p class="sistema-nombre">Arch Linux</p>
+        <p class="descripcion">
+          Construido desde cero.
+          Control absoluto del sistema y configuración avanzada... 
+          Se la paso un mes construiyendo todo, y que locura cuando se le desconfigura algo.
+        </p>
+        <span class="tag">Rolling Release · Linuxero · Precisión</span>
+      </div>
+
+      <div class="sistema-card windows">
+        <h3>Santiago</h3>
+        <p class="sistema-nombre">Windows 11</p>
+        <p class="descripcion">
+          Compatibilidad amplia con herramientas híbridas... ok, es por los juegos.
+          Desarrollo visual y ecosistemas retrocompatibles.
+        </p>
+        <span class="tag">Compatibilidad · Visual · Videojuegos</span>
+      </div>
+
+      <div class="sistema-card mac">
+        <h3>Steeven</h3>
+        <p class="sistema-nombre">macOS</p>
+        <p class="descripcion">
+          Ecosistema optimizado y experiencia pulida para el usuario.
+          Ideal para programación avanzada y quién tiene buen gusto por el diseño.
+        </p>
+        <span class="tag">Unix-like · Optimización · Ecosistema</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<br><br>
+
+  <!-- ==========================================
+       SECCIÓN: EXTRAS
+  ========================================== -->
+
+  <section id="extras">
+    <div class="inner">
+
+      <!-- Bloque: Música -->
+      <div class="extra-bloque">
+        <h2>// MÚSICA</h2>
+        <div class="linea-sub"></div>
+
+        <!-- Lista de track -->
+        <div class="track">
+          <span class="num">01</span>
+          <div class="info">
+            <div class="nombre">「アイドル」</div>
+            <div class="artista">YOASABI</div>
+          </div>
+        </div>
+
+        <div class="track">
+          <span class="num">02</span>
+          <div class="info">
+            <div class="nombre">Daft Punk — Harder Better Faster</div>
+            <div class="artista">Daft Punk</div>
+          </div>
+        </div>
+
+        <div class="track">
+          <span class="num">03</span>
+          <div class="info">
+            <div class="nombre">Losing My Religion</div>
+            <div class="artista">R.E.M</div>
+          </div>
+        </div>
+
+        <div class="track">
+          <span class="num">04</span>
+          <div class="info">
+            <div class="nombre">A Estos Hombres Tristes </div>
+            <div class="artista">Luis Alberto Spinetta</div>
+          </div>
+        </div>
+
+        <div class="track">
+          <span class="num">05</span>
+          <div class="info">
+            <div class="nombre">Kavinsky — Nightcall</div>
+            <div class="artista">Kavinsky</div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bloque: Jueguitos -->
+      <div class="extra-bloque">
+        <h2>// JUEGUITOS :3 </h2>
+        <div class="linea-sub"></div>
+
+        <!-- Tarjeta de juego 1 -->
+        <div class="juego">
+          <h4>DOOM</h4>
+          <p>El clásico. FPS que definió un género y sigue siendo
+             el referente de level-design brutal.</p>
+        </div>
+
+        <!-- Tarjeta de juego 2 -->
+        <div class="juego">
+          <h4>MINECRAFT</h4>
+          <p>El sandbox infinito, que nadie termina. Base de varios de nuestros proyectos (servidor en pc patata).
+          </p>
+        </div>
+
+        <!-- Tarjeta de juego 3 -->
+        <div class="juego">
+          <h4>TERRARIA</h4>
+          <p>Juego en dónde tenemos que sobrevivir lo más que podamos. No, no es MINECRAFT en 2D, es mejor.</p>
+        </div>
+
+        <!-- Tarjeta de juego 4 -->
+        <div class="juego">
+          <h4>Age Of Empires II</h4>
+          <p> Buen lore, el mejor juego de estrategia del mundo</p>
+        </div>
+      </div><!-- /jueguitos -->
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FOOTER
+  ========================================== -->
+  <footer>
+    <div class="logo-footer">[ THE KERNELGARDEN ]</div>
+
+    <!-- Links rápidos del footer -->
+    <div class="links-footer">
+      <a href="#nosotros">Nosotros</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#foro">Foro</a>
+      <a href="#extras">Música</a>
+      <a href="#contacto">Contacto</a>
+      <a href="https://github.com" target="_blank">GitHub</a>
+    </div>
+
+    <!-- Créditos -->
+    <p class="copy">
+      &copy; 2025 The KernelGarden — Hecho con ☕ y demasiado café
+    </p>
+  </footer>
+
+
+</body>
+</html>
